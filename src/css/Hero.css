@@ -1,0 +1,12 @@
+.hero {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.hero img {
+  width: 100%;
+  height: auto; /* keeps aspect ratio */
+  display: block;
+  object-fit: cover;
+}

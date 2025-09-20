@@ -1,0 +1,66 @@
+.about-us {
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.about-us .row {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.about-us .col {
+  flex: 1;
+}
+
+.about-us .about-img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+}
+
+.about-us h2 {
+  font-size: 32px;
+  color: #0c2e8a;
+  margin-bottom: 20px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.about-us h2::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 3px;
+  background: #50d8af;
+  bottom: 0;
+  left: 0;
+}
+
+.about-us ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.about-us ul li {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: flex-start;
+  line-height: 1.6;
+}
+
+.about-us ul li .icon {
+  color: #28c18e;
+  font-size: 20px;
+  margin-right: 10px;
+  margin-top: 3px;
+}
+
+.about-us ul li.highlight {
+  color: #016378;
+  font-weight: 500;
+}

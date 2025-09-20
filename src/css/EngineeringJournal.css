@@ -1,0 +1,74 @@
+.engineering-journal {
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.engineering-journal .container {
+  max-width: 1200px; /* same as navbar container */
+  margin: 0 auto;
+}
+
+.engineering-journal .title {
+  font-size: 32px;
+  color: #0c2e8a;
+  text-transform: uppercase;
+  font-weight: 700;
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.engineering-journal .title::before {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: #50d8af;
+  bottom: 0;
+  left: 0;
+}
+
+.engineering-journal .subtitle {
+  font-size: 16px;
+  color: #555;
+  max-width: 100%;
+  margin-bottom: 40px;
+}
+
+/* Card */
+.journal-card {
+  display: flex;
+  align-items: flex-start;
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  gap: 20px;
+  max-width: 100%;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.journal-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.journal-card .icon {
+  font-size: 40px;
+  color: #28c18e;
+  flex-shrink: 0;
+}
+
+.journal-card h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #0c2e8a;
+}
+
+.journal-card p {
+  margin-top: 6px;
+  font-size: 15px;
+  color: #555;
+}

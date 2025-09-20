@@ -1,0 +1,39 @@
+/* Footer.css */
+
+#footer {
+  background: #f5f8fa; /* light gray background */
+  padding: 20px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  border-top: 1px solid #e4e4e4;
+}
+
+#footer .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#footer a {
+  color: #007bff; /* blue link */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#footer a:hover {
+  color: #0056b3; /* darker blue on hover */
+}
+
+#footer .copyright {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #444;
+}
+
+#footer .credits {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #666;
+}
