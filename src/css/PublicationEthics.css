@@ -1,0 +1,78 @@
+.publication-ethics-page {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #f7f9fc;
+  padding: 2em;
+}
+
+.publication-ethics-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 2.5em;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.main-title {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 0.5em;
+  position: relative;
+}
+
+.main-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #007bff;
+  margin: 0.2em auto 0;
+}
+
+.intro-text {
+  text-align: center;
+  font-size: 1em;
+  color: #666;
+  margin-bottom: 2em;
+}
+
+.section {
+  margin-bottom: 2em;
+  padding-bottom: 2em;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.section-title {
+  font-size: 1.5em;
+  color: #007bff;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+.section-text {
+  font-size: 1em;
+  line-height: 1.6;
+  color: #444;
+}
+
+@media (max-width: 768px) {
+  .publication-ethics-container {
+    padding: 1.5em;
+  }
+  .main-title {
+    font-size: 2em;
+  }
+  .section-title {
+    font-size: 1.3em;
+  }
+  .section-text {
+    font-size: 0.95em;
+  }
+}

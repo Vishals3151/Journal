@@ -33,27 +33,26 @@ const Navbar = () => {
             <img src="/media/images/logo.png" alt="MAT Journals" />
           </div>
           <nav className="menu">
-            <a href="#">Home</a>
+            <a href="/">Home</a>
             <div className="dropdown">
               <a href="#">Journals ▾</a>
               <div className="dropdown-menu">
-                <a href="#">Journal 1</a>
-                <a href="#">Journal 2</a>
-                <a href="#">Journal 3</a>
+                <a href="/national">National</a>
+                <a href="/international">International</a>
               </div>
             </div>
             <div className="dropdown">
-              <a href="#">Subscribers ▾</a>
+              <a href="/subscriber">Subscribers ▾</a>
               <div className="dropdown-menu">
                 <a href="#">Subscriber 1</a>
                 <a href="#">Subscriber 2</a>
               </div>
             </div>
-            <a href="#">Indexing</a>
-            <a href="#">DOI</a>
-            <a href="#">Publication Ethics</a>
-            <a href="#">Career</a>
-            <a href="#">Contact</a>
+            <a href="/indexing">Indexing</a>
+            <a href="/doi">DOI</a>
+            <a href="/PublicationEthics">Publication Ethics</a>
+            <a href="/career">Career</a>
+            <a href="/contact">Contact</a>
           </nav>
         </div>
       </div>
