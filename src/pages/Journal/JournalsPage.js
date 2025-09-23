@@ -1,6 +1,7 @@
 import React from 'react';
-import journalsData from './journalsData'; // Import your data
-import '../../css/JournalsPage.css'; // Import the CSS file
+import { Link } from 'react-router-dom';
+import journalsData from './journalsData';
+import '../../css/JournalsPage.css';
 
 const JournalsPage = () => {
   return (
@@ -10,17 +11,23 @@ const JournalsPage = () => {
           <h2 className="journal-section-title">{category}</h2>
           <div className="journal-grid">
             {journals.map((journal) => (
-              <div key={journal.id} className="journal-card">
-                <div className="journal-cover">
-                  <img src={journal.coverImage} alt={journal.title} />
+              <Link
+                key={journal.id}
+                to={`/journals/${journal.id}`}
+                className="journal-card-link"
+              >
+                <div className="journal-card">
+                  <div className="journal-cover">
+                    <img src={journal.coverImage} alt={journal.title} />
+                  </div>
+                  <div className="journal-details">
+                    <h3 className="journal-title">{journal.title}</h3>
+                    {journal.eISSN && <p>e-ISSN: {journal.eISSN}</p>}
+                    {journal.pISSN && <p>p-ISSN: {journal.pISSN}</p>}
+                    <p>{journal.details}</p>
+                  </div>
                 </div>
-                <div className="journal-details">
-                  <h3 className="journal-title">{journal.title}</h3>
-                  {journal.eISSN && <p>e-ISSN: {journal.eISSN}</p>}
-                  {journal.pISSN && <p>p-ISSN: {journal.pISSN}</p>}
-                  <p>{journal.details}</p>
-                </div>
-              </div>
+              </Link>
             ))}
           </div>
         </section>
